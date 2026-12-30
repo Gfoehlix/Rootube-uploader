@@ -10,4 +10,11 @@ Rootube Uploader is a private, non-commercial tool. Its only user is the owner o
 
 It is not offered to other people and has no public sign-in.
 
-[Privacy policy](PRIVACY.md)
+## YouTube
+
+This tool uses YouTube API Services. It is not affiliated with or endorsed by YouTube or Google.
+
+- [Privacy policy](PRIVACY.md)
+- [Terms of use](TERMS.md)
+- [YouTube Terms of Service](https://www.youtube.com/t/terms)
+- [Google Privacy Policy](https://policies.google.com/privacy)
